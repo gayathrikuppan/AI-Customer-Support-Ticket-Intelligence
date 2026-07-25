@@ -1,0 +1,178 @@
+# AI Customer Support Ticket Intelligence
+
+## Project Overview
+
+AI Customer Support Ticket Intelligence is a web-based application that helps customers create support tickets and automatically classifies them using simple AI logic.
+
+The system predicts:
+- Ticket Category
+- Ticket Sentiment
+- Ticket Priority
+- Ticket Status
+
+It also provides a dashboard with charts and ticket statistics.
+
+---
+
+## Features
+
+- User Registration
+- User Login
+- Create Ticket
+- Edit Ticket
+- Delete Ticket
+- Search Tickets
+- Filter Tickets
+- Dashboard
+- Pie Chart
+- Bar Chart
+- AI Category Prediction
+- AI Sentiment Prediction
+- Profile Page
+- Logout
+
+---
+
+## Technology Stack
+
+### Frontend
+- React.js
+- React Router
+- Axios
+- Recharts
+- CSS
+
+### Backend
+- Spring Boot
+- Java
+- REST API
+
+### Database
+- MySQL
+
+---
+
+## AI Features
+
+### Category Prediction
+
+The system predicts ticket category based on keywords.
+
+Example:
+
+- Login → Login Category
+- Payment → Payment Category
+- Password → Account Category
+- Network → Network Category
+
+---
+
+### Sentiment Prediction
+
+The system predicts customer sentiment.
+
+Negative:
+- unable
+- failed
+- error
+
+Positive:
+- thanks
+- good
+
+Otherwise:
+- Neutral
+
+---
+
+## Dashboard
+
+Dashboard includes:
+
+- Total Tickets
+- Open Tickets
+- Closed Tickets
+- In Progress Tickets
+- Recent Tickets
+- Pie Chart
+- Category Bar Chart
+
+---
+
+## Project Structure
+
+AI-Customer-Support-Ticket-Intelligence
+
+├── backend
+
+├── frontend
+
+├── docs
+
+├── postman
+
+├── ai_customer_support.sql
+
+└── README.md
+
+---
+
+## Installation
+
+### Backend
+
+```bash
+cd backend/ticketbackend
+mvn spring-boot:run
+```
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+## Database
+
+Import
+
+```
+ai_customer_support.sql
+```
+
+into MySQL.
+
+---
+
+## Screenshots
+
+- Login Page
+- Dashboard
+- Create Ticket
+- My Tickets
+- Profile
+
+---
+
+## Future Enhancements
+
+- Machine Learning Model
+- Email Notifications
+- Admin Panel
+- Ticket Assignment
+- Resolution Time Prediction
+- Chatbot Integration
+
+---
+
+## Author
+
+**Gayathri K**
+
+Final Year B.E. AI & ML
+
+Adhiparasakthi Engineering College

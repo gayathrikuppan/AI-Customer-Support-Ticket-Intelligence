@@ -1,0 +1,57 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="yPpoPIE0nxjNYH0WL7GV">
+    <mxGraphModel dx="1572" dy="868" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;strokeWidth=1;fontStyle=1;fontSize=13;" value="AI Customer Support Ticket Intelligence Platform" vertex="1">
+          <mxGeometry height="30" width="360" x="240" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;Users&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Customer&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Support Agent&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Admin&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="180" x="20" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Frontend(React)&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;User Login&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;Create Ticket&lt;/div&gt;&lt;div&gt;&amp;nbsp;View Ticket Status&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Dashboard&lt;/span&gt;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="180" x="230" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-29" edge="1" parent="1" source="yoQQtj8YpDTBOZ0Y33h8-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="yoQQtj8YpDTBOZ0Y33h8-24">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="534.5" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Backend(FastAPI)&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;REST API&lt;/div&gt;&lt;div&gt;&amp;nbsp;Authentication&lt;/div&gt;&lt;div&gt;&amp;nbsp; Ticket Processing&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&amp;nbsp;AI Integration&lt;/span&gt;&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="170" x="450" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Database (MySQL)&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;Users&lt;/div&gt;&lt;div&gt;&amp;nbsp;Tickets&lt;/div&gt;&lt;div&gt;Categories&lt;/div&gt;&lt;div&gt;Priorities&lt;/div&gt;&lt;div&gt;&amp;nbsp;Teams&lt;/div&gt;&lt;/div&gt;&lt;div&gt;Activity Logs&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="160" x="660" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-31" edge="1" parent="1" source="yoQQtj8YpDTBOZ0Y33h8-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="yoQQtj8YpDTBOZ0Y33h8-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AI Module (Python)&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;Ticket Classification&lt;/div&gt;&lt;div&gt;&amp;nbsp;Priority Prediction&lt;/div&gt;&lt;div&gt;&amp;nbsp;Sentiment Analysis&lt;/div&gt;&lt;div&gt;Team Recommendation&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="175" x="447.5" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="External Services&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&amp;nbsp;Email Service&lt;/div&gt;&lt;div&gt;Notification Service&lt;/div&gt;&lt;div&gt;&amp;nbsp;Logging Service&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="170" x="450" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-26" edge="1" parent="1" source="yoQQtj8YpDTBOZ0Y33h8-16" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yoQQtj8YpDTBOZ0Y33h8-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="300" y="410" as="sourcePoint" />
+            <mxPoint x="350" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-27" edge="1" parent="1" source="yoQQtj8YpDTBOZ0Y33h8-20" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yoQQtj8YpDTBOZ0Y33h8-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="300" y="410" as="sourcePoint" />
+            <mxPoint x="350" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yoQQtj8YpDTBOZ0Y33h8-28" edge="1" parent="1" source="yoQQtj8YpDTBOZ0Y33h8-23" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="yoQQtj8YpDTBOZ0Y33h8-21" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="300" y="410" as="sourcePoint" />
+            <mxPoint x="350" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

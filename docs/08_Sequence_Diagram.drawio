@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" agent="5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel dx="1022" dy="1664" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Sequence Diagram for AI Customer Support Ticket Intelligence Platform&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="530" x="150" y="-1080" as="geometry" />
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="AI Module&amp;nbsp;" vertex="1">
+          <mxGeometry height="300" width="100" x="490" y="-1000" as="geometry" />
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Database&amp;nbsp;" vertex="1">
+          <mxGeometry height="300" width="100" x="630" y="-1000" as="geometry" />
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-7" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="&amp;nbsp;Backend&amp;nbsp;" vertex="1">
+          <mxGeometry height="300" width="100" x="340" y="-1000" as="geometry" />
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Frontend&amp;nbsp;" vertex="1">
+          <mxGeometry height="300" width="100" x="200" y="-1000" as="geometry" />
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Customer" vertex="1">
+          <mxGeometry height="300" width="100" x="40" y="-1000" as="geometry" />
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-11" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-10" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.516;exitY=0.231;exitDx=0;exitDy=0;exitPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-8" value="&lt;strong data-start=&quot;172&quot; data-end=&quot;189&quot;&gt;Login Request&lt;/strong&gt;">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="480" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-13" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-8" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.532;exitY=0.305;exitDx=0;exitDy=0;exitPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-7" value="Validate Login">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="480" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-14" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-7" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.476;exitY=0.401;exitDx=0;exitDy=0;exitPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-6" value="Check User Credentials">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="480" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-16" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-6" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.496;exitY=0.521;exitDx=0;exitDy=0;exitPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-7" value="User Details">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="480" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-17" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-7" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.532;exitY=0.633;exitDx=0;exitDy=0;exitPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-5" value="Analyze User Request">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="480" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-19" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-5" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.488;exitY=0.719;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.476;entryY=0.721;entryDx=0;entryDy=0;entryPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-7" value="Analysis Result">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="400" y="-784" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-20" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-7" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.468;exitY=0.82;exitDx=0;exitDy=0;exitPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-8" value="Login Success">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="480" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74QC2Jrz_46eI6tlPZxs-21" edge="1" parent="1" source="74QC2Jrz_46eI6tlPZxs-8" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0.5;exitY=0.913;exitDx=0;exitDy=0;exitPerimeter=0;" target="74QC2Jrz_46eI6tlPZxs-10" value="Display Dashboard">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="420" y="-850" as="sourcePoint" />
+            <mxPoint x="480" y="-850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,151 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="p-Dk5z00M7OgoUY4lySo">
+    <mxGraphModel dx="2044" dy="2228" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wRs4rOLqKZoY9adpfZli-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Activity Diagram for AI Customer Support Ticket Intelligence Platform&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="450" x="180" y="-1080" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-7" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="380" y="-1050" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-8" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-7" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="-970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="User Login" vertex="1">
+          <mxGeometry height="40" width="120" x="335" y="-970" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-10" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-9" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-880" as="sourcePoint" />
+            <mxPoint x="395" y="-880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Create Ticket" vertex="1">
+          <mxGeometry height="40" width="120" x="335" y="-880" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-12" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-13" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-590" as="sourcePoint" />
+            <mxPoint x="395" y="-760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-14" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-11" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="395" y="-820" as="sourcePoint" />
+            <mxPoint x="395" y="-800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Submit Ticket" vertex="1">
+          <mxGeometry height="40" width="120" x="335" y="-800" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-15" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-13" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-610" as="sourcePoint" />
+            <mxPoint x="395" y="-710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AI Classifies Ticket" vertex="1">
+          <mxGeometry height="40" width="120" x="335" y="-710" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-17" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-18" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-610" as="sourcePoint" />
+            <mxPoint x="395" y="-580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-19" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-16" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="395" y="-640" as="sourcePoint" />
+            <mxPoint x="395" y="-620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Predict Priority" vertex="1">
+          <mxGeometry height="40" width="120" x="335" y="-620" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-21" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-18" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-510" as="sourcePoint" />
+            <mxPoint x="395" y="-530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-28" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Is Ticket Valid?" vertex="1">
+          <mxGeometry height="40" width="80" x="355" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-29" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-28" style="edgeStyle=orthogonalEdgeStyle;html=1;align=left;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" value="no">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="480" y="-400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-30" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-28" style="edgeStyle=orthogonalEdgeStyle;html=1;align=left;verticalAlign=top;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" value="yes">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="340" y="-400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Display Error Message" vertex="1">
+          <mxGeometry height="40" width="120" x="420" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Create Ticket" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-33" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-32" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wRs4rOLqKZoY9adpfZli-34" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-210" as="sourcePoint" />
+            <mxPoint x="340" y="-310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AI Analyze Ticket" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="-330" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-35" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-34" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-210" as="sourcePoint" />
+            <mxPoint x="340" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Assign Priority" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="-250" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-37" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-36" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-190" as="sourcePoint" />
+            <mxPoint x="340" y="-170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Save Ticket" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="-170" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-39" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-38" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wRs4rOLqKZoY9adpfZli-40" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-190" as="sourcePoint" />
+            <mxPoint x="340" y="-100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Notify Employee" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-41" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="325" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-42" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-40" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="wRs4rOLqKZoY9adpfZli-41" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-20" as="sourcePoint" />
+            <mxPoint x="420" y="-70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-43" edge="1" parent="1" source="wRs4rOLqKZoY9adpfZli-31" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wRs4rOLqKZoY9adpfZli-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="-170" as="sourcePoint" />
+            <mxPoint x="480" y="-330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wRs4rOLqKZoY9adpfZli-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&#xa;Create Ticket&#xa;&#xa;" vertex="1">
+          <mxGeometry height="40" width="120" x="420" y="-320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
